@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_procformat_asthma",
+  "source_file": "ProcFormat_Asthma_2016.sas",
+  "source_blob_sha": "636e936809df71c4354f24c42bd1ec1b3392f247",
+  "source_commit": "82d2749f96936ad3bd1869dd761f61c967e23e06",
+  "notes": "PROC FORMAT library for the 2016 asthma call-back survey. LIBNAME path redirected from the network drive to the bundle folder; the one VALUE definition ($QSTLANG_F21, a name ending in a digit) is left out; everything else is as written."
+}

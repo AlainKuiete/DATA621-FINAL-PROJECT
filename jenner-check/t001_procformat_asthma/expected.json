@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-16T12:01:54.589935Z",
+  "_captured_run_id": "r_5fce4accf83f4223af8636f0dc371af6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Format $BIRTHW1Z has been output.",
+    "NOTE: Format $HEIGHT1Z has been output.",
+    "NOTE: Format $IDAY_F has been output.",
+    "NOTE: PROCEDURE FORMAT used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
